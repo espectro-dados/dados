@@ -1,0 +1,89 @@
+{
+  "mes": "2026-11",
+  "gerado_em": "2026-12-02T05:30:11.248Z",
+  "versao_esquema": 4,
+  "licenca": {
+    "nome": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "inicio_do_registo": "2026-08-07",
+  "periodo": {
+    "de": "2026-11-01",
+    "ate": "2026-11-30"
+  },
+  "ficheiros": [
+    {
+      "nome": "orgaos.csv.gz",
+      "tabela": "orgaos",
+      "bytes": 11036,
+      "sha256": "0f4fe5c1f72b46413909541e07dd0fa696443e589e0b581b36a96014f9bd5e40",
+      "linhas": 66
+    },
+    {
+      "nome": "proprietarios.csv.gz",
+      "tabela": "proprietarios",
+      "bytes": 1423,
+      "sha256": "ecf0fed0f2855a6d88f2ecc6c004555a03047dd9e5e43d1642f255d2e962a0e0",
+      "linhas": 55
+    },
+    {
+      "nome": "historico-propriedade.csv.gz",
+      "tabela": "historico-propriedade",
+      "bytes": 18716,
+      "sha256": "b3df1d796f427985ae3f2bcbebaccb925f9a82554922fb11637c978ba4e39589",
+      "linhas": 204
+    },
+    {
+      "nome": "feeds.csv.gz",
+      "tabela": "feeds",
+      "bytes": 1801,
+      "sha256": "9985bc47119f5f84fd5d35e3dc0577481ebbe219be09f0b3644632068455683b",
+      "linhas": 78
+    },
+    {
+      "nome": "historias.csv.gz",
+      "tabela": "historias",
+      "bytes": 1604569,
+      "sha256": "3166f175399817f96451f85aad701a852e503bdfcec78b124662a68c23f7ca3a",
+      "linhas": 38474
+    },
+    {
+      "nome": "artigos.csv.gz",
+      "tabela": "artigos",
+      "bytes": 3754210,
+      "sha256": "fa2a1c45c1383931a7657cfdfe868b9320dd86a2f7ee20c59f4fbca264307a3b",
+      "linhas": 75545
+    },
+    {
+      "nome": "texto-partilhado.csv.gz",
+      "tabela": "texto-partilhado",
+      "bytes": 225270,
+      "sha256": "1c6195c2e12b8d8d3275351ca765687282ecfd3719215ffdff44ef6c0605b0bc",
+      "linhas": 63494
+    },
+    {
+      "nome": "versoes-de-titulo.csv.gz",
+      "tabela": "versoes-de-titulo",
+      "bytes": 22512,
+      "sha256": "2af86f77bdd1f5212d794c8fc6667f0ef3caade457d9370bbae116fca7987fde",
+      "linhas": 3442
+    },
+    {
+      "nome": "esquema.json",
+      "tabela": null,
+      "bytes": 17302,
+      "sha256": "6c029d9e03d5d0b55279e2f3ce3edfc9f9db42c532ada67a1fe103d09fef0d21",
+      "linhas": null
+    }
+  ],
+  "contagens": {
+    "orgaos": 66,
+    "proprietarios": 55,
+    "historico-propriedade": 204,
+    "feeds": 78,
+    "historias": 38474,
+    "artigos": 75545,
+    "texto-partilhado": 63494,
+    "versoes-de-titulo": 3442
+  }
+}

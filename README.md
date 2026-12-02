@@ -2,11 +2,11 @@
 
 ## In English
 
-Monthly open data on the Portuguese news media: the owner of each of 64 outlets, with a dated history of ownership records and the public source of each record, and the articles those outlets published since 7 August 2026, grouped into stories about the same event. One folder per month, CSV in UTF-8 compressed with gzip. Column descriptions are in each version's `esquema.json`, checksums in `SHA256SUMS`. Headlines and article text are not included; article URLs are. Licence: CC BY 4.0. Contact: contacto@oespectro.eu.
+Monthly open data on the Portuguese news media: the owner of each of 66 outlets, with a dated history of ownership records and the public source of each record, and the articles those outlets published since 7 August 2026, grouped into stories about the same event. One folder per month, CSV in UTF-8 compressed with gzip. Column descriptions are in each version's `esquema.json`, checksums in `SHA256SUMS`. Headlines and article text are not included; article URLs are. Licence: CC BY 4.0. Contact: contacto@oespectro.eu.
 
-O registo do espectro, oespectro.eu, em ficheiros mensais. O espectro lê os feeds de 64 órgãos de informação portugueses, junta numa história os artigos sobre o mesmo acontecimento e guarda quem publicou o quê e quando, desde 7 de agosto de 2026. Mantém também o registo dos órgãos, com o proprietário de cada título e as fontes dessa leitura. Este repositório tem tudo isso em CSV, uma pasta por mês, para quem queira contar, conferir ou estudar.
+O registo do espectro, oespectro.eu, em ficheiros mensais. O espectro lê os feeds de 66 órgãos de informação portugueses, junta numa história os artigos sobre o mesmo acontecimento e guarda quem publicou o quê e quando, desde 7 de agosto de 2026. Mantém também o registo dos órgãos, com o proprietário de cada título e as fontes dessa leitura. Este repositório tem tudo isso em CSV, uma pasta por mês, para quem queira contar, conferir ou estudar.
 
-![Artigos por grupo proprietário, outubro de 2026](https://oespectro.eu/medicoes/2026-10/grafico/proprietarios.png)
+![Artigos por grupo proprietário, novembro de 2026](https://oespectro.eu/medicoes/2026-11/grafico/proprietarios.png)
 
 ## Ficheiros de cada versão
 
@@ -31,8 +31,8 @@ CSV em UTF-8 sem BOM, comprimido com gzip. Instantes em ISO 8601, UTC. Listas se
 ```python
 import pandas as pd
 
-artigos = pd.read_csv("2026-10/artigos.csv.gz")
-orgaos = pd.read_csv("2026-10/orgaos.csv.gz")
+artigos = pd.read_csv("2026-11/artigos.csv.gz")
+orgaos = pd.read_csv("2026-11/orgaos.csv.gz")
 # Até à versão 2026-09 a coluna chama-se "dono".
 por_proprietario = artigos.merge(orgaos[["orgao", "proprietario"]], on="orgao").groupby("proprietario").size()
 print(por_proprietario.sort_values(ascending=False).head(10))
@@ -51,12 +51,13 @@ Os títulos e os textos dos artigos pertencem aos órgãos que os publicaram e n
 | `2026-08` | 7 a 31 de agosto de 2026 | 24 de setembro de 2026 | 1 | [erratas](2026-08/ERRATA.md) |
 | `2026-09` | 1 a 30 de setembro de 2026 | 2 de outubro de 2026 | 2 | |
 | `2026-10` | 1 a 31 de outubro de 2026 | 2 de novembro de 2026 | 3 | |
+| `2026-11` | 1 a 30 de novembro de 2026 | 2 de dezembro de 2026 | 4 | |
 
 Uma versão fecha depois de o mês acabar e os ficheiros não voltam a mudar. Um erro encontrado depois fica numa errata, na pasta da versão, com a forma de o corrigir. A versão seguinte sai no dia 2 de cada mês.
 
 ## Licença e citação
 
-CC BY 4.0, texto integral em `LICENSE`. Cite a versão e não o repositório, por exemplo «espectro, oespectro.eu/dados/2026-10, gerada a 2 de novembro de 2026». O `CITATION.cff` tem a citação da versão mais recente. A versão 2026-08 está também no Zenodo, com o DOI [10.5281/zenodo.23396490](https://doi.org/10.5281/zenodo.23396490); o DOI [10.5281/zenodo.23396489](https://doi.org/10.5281/zenodo.23396489) leva sempre à versão mais recente que lá está.
+CC BY 4.0, texto integral em `LICENSE`. Cite a versão e não o repositório, por exemplo «espectro, oespectro.eu/dados/2026-11, gerada a 2 de dezembro de 2026». O `CITATION.cff` tem a citação da versão mais recente. A versão 2026-08 está também no Zenodo, com o DOI [10.5281/zenodo.23396490](https://doi.org/10.5281/zenodo.23396490); o DOI [10.5281/zenodo.23396489](https://doi.org/10.5281/zenodo.23396489) leva sempre à versão mais recente que lá está.
 
 ## Contacto
 
